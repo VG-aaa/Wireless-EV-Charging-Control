@@ -1,0 +1,16 @@
+case_name,simulation_backend
+fixed_nominal,MATLAB 24.1.0.2837808 (R2024a) Update 7
+slow_feedback_clean,MATLAB 24.1.0.2837808 (R2024a) Update 7
+slow_feedback_noise,MATLAB 24.1.0.2837808 (R2024a) Update 7
+nominal_feedback_clean,Verified local MATLAB R2025b Update 4 / Simulink CSV (reused)
+nominal_feedback_noise,MATLAB 24.1.0.2837808 (R2024a) Update 7
+fast_observer_clean,MATLAB 24.1.0.2837808 (R2024a) Update 7
+fast_observer_noise,MATLAB 24.1.0.2837808 (R2024a) Update 7
+load_bus_fixed,MATLAB 24.1.0.2837808 (R2024a) Update 7
+load_bus_observer,MATLAB 24.1.0.2837808 (R2024a) Update 7
+k_160_fixed,MATLAB 24.1.0.2837808 (R2024a) Update 7
+k_160_observer,MATLAB 24.1.0.2837808 (R2024a) Update 7
+k_120_fixed,MATLAB 24.1.0.2837808 (R2024a) Update 7
+k_120_observer,MATLAB 24.1.0.2837808 (R2024a) Update 7
+k_080_fixed,MATLAB 24.1.0.2837808 (R2024a) Update 7
+k_080_observer,MATLAB 24.1.0.2837808 (R2024a) Update 7

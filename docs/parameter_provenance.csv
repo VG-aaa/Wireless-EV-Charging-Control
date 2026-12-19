@@ -1,0 +1,24 @@
+﻿symbol,value,unit,evidence_class,source,reason,uncertainty_or_tested_range
+L1,90,uH,original model,Mutual Inductance block,Retained transmitter coil,Not supplied
+L2,1100,uH,original model,Mutual Inductance block,Retained receiver coil,Not supplied
+"Lpe,Lse",100 each,uH,original model,External Series RLC Branches,Pure inductors retained; saved inactive R excluded,Not supplied
+"r1,r2",1.1 each,ohm,original model,Mutual Inductance block,Winding copper loss retained,Not supplied
+Ron,0.001 per device,ohm,original model,Universal Bridge blocks,Two devices per conducting path,Not supplied
+Vf,0,V,original model idealization,Bridge blocks,No diode forward drop modeled,Idealization
+Vdc,200,V,original model,DC source,"Supply condition, not control input",Tested 180 V
+T,11.76,us,original model,Pulse Generator blocks,Fixed switching period,No frequency scan
+Co,10,uF,original model,Output branch,Retained output-energy state,Not supplied
+RL,100,ohm,original model,Output parallel resistor,Resistive voltage-regulation study; not a battery,Tested 80 ohm
+M original,1000,uH,invalid original value,Mutual Inductance block,Rejected: k=3.1782 exceeds physical bound,Not used
+Rm original,1,ohm,original cross-resistance,Mutual Inductance block,Replaced by zero cross loss; independent copper losses retained,Not measured
+"Cp,Cs original",35 each,nF,original model,Series compensation branches,Replaced to tune complete series inductances,Not used
+k0,0.20,1,project design,Loose-coupling scenario; contextual literature Aditya2016,Physical energy matrix; not geometry-calibrated,Finite grid 0.20/0.16/0.12/0.08
+M0,62.9285308902,uH,project derived,k0*sqrt(L1*L2),Derived from selected coupling,62.9285/50.3428/37.7571/25.1714 uH
+Rm,0,ohm,simplifying assumption,Independent winding-loss model,No validated cross-loss model supplied,Not scanned
+Cp,18.4374691143,nF,project derived,1/(ws^2*(L1+Lpe)),Tune TOTAL primary series inductance,No tolerance scan
+Cs,2.9192659431,nF,project derived,1/(ws^2*(L2+Lse)),Tune TOTAL secondary series inductance,No tolerance scan
+deadtime,235.2,ns,project design,0.02*T,Explicit complementary gate blanking,No device datasheet supplied
+phi limits,0.05 to 2.9,rad,project design,wpt_parameters.m,Real four-gate phase actuator; physical feasibility checked,No phase saturation observed in tested cases
+reference,95 to 105,V,project design,wpt_parameters.m,Around achievable nominal 100 V point,Two steps only
+study limits,8 A / 3 A / 140 V / 2000 V / 150 W,SI,project requirements,I1pk/I2pk/Voutpk/VcapPk/PoutCycle,Chosen headroom; not manufacturer ratings,Fixed before final batch
+noise sigma,0.1,V,project assumption,noise.csv; seed3304,Shared vo samples across candidates,One random realization

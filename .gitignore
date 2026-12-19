@@ -1,0 +1,11 @@
+*.slx
+*.slxc
+*.mat
+*.asv
+*.log
+*.mldatx
+slprj/
+results_matlab_*/
+results_simulink_*/
+.DS_Store
+.env*
